@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Product — RADWAAN</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><img src="assets/logo.png" alt="RADWAAN"></a>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartCount">0</span></a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="smoke-overlay"></div>
+
+    <main>
+        <section class="section product-section">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a><span>/</span>
+                    <a href="shop.html">Shop</a><span>/</span>
+                    <span id="breadcrumbProduct">Product</span>
+                </div>
+                <div class="product-layout" id="productLayout">
+                    <div class="product-gallery">
+                        <div class="product-image-main"><img src="" alt="" id="productImage"></div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category-badge" id="productCategory"></span>
+                        <h1 class="product-name" id="productName"></h1>
+                        <p class="product-name-ar" id="productNameAr"></p>
+                        <p class="product-subtitle" id="productSubtitle"></p>
+                        <div class="product-price-display"><span class="product-price" id="productPrice"></span></div>
+
+                        <div class="product-sizes" id="productSizes"></div>
+
+                        <div class="product-quantity">
+                            <label>Quantity</label>
+                            <div class="quantity-control">
+                                <button class="qty-btn" onclick="changeProductQty(-1)" aria-label="Decrease">−</button>
+                                <input type="number" class="qty-input" id="productQty" value="1" min="1" max="10" readonly>
+                                <button class="qty-btn" onclick="changeProductQty(1)" aria-label="Increase">+</button>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-full btn-lg btn-shine add-to-cart-btn" id="addToCartBtn" onclick="addToCartFromProduct()">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+
+                        <!-- Mobile sticky add to cart -->
+                        <div class="mobile-sticky-cart" id="mobileStickyCart">
+                            <div class="mobile-sticky-price" id="mobileStickyPrice"></div>
+                            <button class="btn btn-primary btn-shine" onclick="addToCartFromProduct()"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+                        </div>
+
+                        <div class="product-meta">
+                            <div class="product-meta-item"><i class="fas fa-truck"></i><span>Nationwide Delivery</span></div>
+                            <div class="product-meta-item"><i class="fas fa-shield-alt"></i><span>100% Authentic</span></div>
+                            <div class="product-meta-item"><i class="fas fa-gift"></i><span>Premium Packaging</span></div>
+                            <div class="product-meta-item"><i class="fab fa-whatsapp"></i><a href="https://wa.me/8801814112128" target="_blank" style="color:var(--gold)">Ask About This Product</a></div>
+                        </div>
+
+                        <div class="product-details-tabs">
+                            <div class="tab-buttons">
+                                <button class="tab-btn active" onclick="switchTab('description')">Description</button>
+                                <button class="tab-btn" onclick="switchTab('notes')">Notes</button>
+                                <button class="tab-btn" onclick="switchTab('details')">Details</button>
+                            </div>
+                            <div class="tab-content active" id="tab-description"><p id="productDescription"></p></div>
+                            <div class="tab-content" id="tab-notes"><div class="notes-pyramid" id="productNotes"></div></div>
+                            <div class="tab-content" id="tab-details"><div class="details-list" id="productDetails"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/logo.png" alt="RADWAAN" class="footer-logo">
+                    <p class="footer-tagline">Ancient Essence, Modern Mastery</p>
+                    <p class="footer-desc">Bangladesh's premier luxury fragrance house. Crafting exceptional attars and perfumes from Chattogram to the world.</p>
+                </div>
+                <div class="footer-links"><h4>Explore</h4><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="shop.html">Shop</a><a href="about.html">Our Story</a></div>
+                <div class="footer-links"><h4>Help</h4><a href="shipping.html">Shipping & Delivery</a><a href="contact.html">Contact Us</a></div>
+                <div class="footer-contact"><h4>Get in Touch</h4><a href="mailto:contact.radwaan@gmail.com"><i class="fas fa-envelope"></i> contact.radwaan@gmail.com</a><a href="https://wa.me/8801814112128"><i class="fab fa-whatsapp"></i> +880 1814-112128</a><p><i class="fas fa-map-marker-alt"></i> Chattogram, Bangladesh</p></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025–2026 RADWAAN (رضوان). All Rights Reserved.</p></div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/8801814112128" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

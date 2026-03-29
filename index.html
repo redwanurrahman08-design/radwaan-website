@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>RADWAAN (رضوان) — Ancient Essence, Modern Mastery</title>
+    <meta name="description" content="RADWAAN — Bangladesh's premier luxury fragrance house. Premium attars and perfumes crafted in Chattogram. Ancient Essence, Modern Mastery.">
+    <meta name="theme-color" content="#0a3d2e">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <img src="assets/logo.png" alt="RADWAAN" class="loader-logo">
+            <div class="loader-bar"><div class="loader-fill"></div></div>
+            <p class="loader-text">Ancient Essence, Modern Mastery</p>
+        </div>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><img src="assets/logo.png" alt="RADWAAN"></a>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cartCount">0</span></a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="smoke-overlay"></div>
+
+    <!-- HERO — Clean gateway image, NO logo overlay -->
+    <section class="hero" id="hero">
+        <div class="hero-bg" style="background-image:url('assets/hero-gateway.jpeg')"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <div class="hero-text-block">
+                <h1 class="hero-title reveal-hero" style="animation-delay:.4s">RADWAAN</h1>
+                <p class="hero-title-ar reveal-hero" style="animation-delay:.6s">رضوان</p>
+                <div class="hero-divider reveal-hero" style="animation-delay:.8s">
+                    <span class="hero-divider-line"></span>
+                    <span class="hero-divider-ornament">✦</span>
+                    <span class="hero-divider-line"></span>
+                </div>
+                <p class="hero-tagline reveal-hero" style="animation-delay:1s">Ancient Essence, Modern Mastery</p>
+                <p class="hero-subtitle reveal-hero" style="animation-delay:1.2s">Bangladesh's Premier Luxury Fragrance House</p>
+                <div class="hero-buttons reveal-hero" style="animation-delay:1.4s">
+                    <a href="shop.html" class="btn btn-primary btn-shine">Shop Collection</a>
+                    <a href="collections.html" class="btn btn-outline">Explore</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Discover</span>
+            <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
+        </div>
+    </section>
+
+    <main>
+
+        <!-- MARQUEE -->
+        <div class="marquee-strip">
+            <div class="marquee-track">
+                <span>★ Premium Attars & Perfumes</span>
+                <span>★ Crafted in Chattogram</span>
+                <span>★ 100% Authentic</span>
+                <span>★ Nationwide Delivery</span>
+                <span>★ Ancient Essence, Modern Mastery</span>
+                <span>★ Premium Attars & Perfumes</span>
+                <span>★ Crafted in Chattogram</span>
+                <span>★ 100% Authentic</span>
+                <span>★ Nationwide Delivery</span>
+                <span>★ Ancient Essence, Modern Mastery</span>
+            </div>
+        </div>
+
+        <!-- INTRO -->
+        <section class="section section-intro">
+            <div class="container">
+                <div class="intro-content reveal">
+                    <span class="section-subtitle">Welcome to RADWAAN</span>
+                    <h2 class="section-title">Where Tradition Meets Artistry</h2>
+                    <div class="section-divider"></div>
+                    <p class="intro-text">RADWAAN brings you the finest fragrances — crafted from rare oud, precious rose, pure musk, and the world's most treasured ingredients. Each scent is a masterpiece of heritage and innovation, blending centuries-old Eastern perfumery traditions with contemporary excellence.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLLECTIONS -->
+        <section class="section section-dark">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Our World</span>
+                    <h2 class="section-title">Two Collections, One Vision</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="collections-grid reveal">
+                    <a href="collections.html#attar" class="collection-card">
+                        <div class="collection-card-img">
+                            <img src="assets/attar-collection.jpeg" alt="Attar Collection" loading="lazy">
+                        </div>
+                        <div class="collection-card-content">
+                            <span class="collection-card-label">Ancient Essence</span>
+                            <h3>The Attar Collection</h3>
+                            <p>Pure, alcohol-free perfume oils. Timeless. Concentrated. Long-lasting.</p>
+                            <span class="collection-card-link">Explore Collection <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                    <a href="collections.html#perfume" class="collection-card">
+                        <div class="collection-card-img">
+                            <img src="assets/perfume-collection.jpeg" alt="Perfume Collection" loading="lazy">
+                        </div>
+                        <div class="collection-card-content">
+                            <span class="collection-card-label">Modern Mastery</span>
+                            <h3>The Perfume Collection</h3>
+                            <p>Bold Eau de Parfums. Contemporary. Powerful. Refined.</p>
+                            <span class="collection-card-link">Explore Collection <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">Hand-Picked</span>
+                    <h2 class="section-title">Featured Fragrances</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="products-grid reveal" id="featuredProducts"></div>
+                <div class="section-cta reveal">
+                    <a href="shop.html" class="btn btn-outline btn-shine">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS COUNTER -->
+        <section class="section-stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-count="100">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Authentic Ingredients</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-count="18">0</span><span class="stat-suffix">hrs+</span>
+                        <span class="stat-label">Attar Longevity</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-count="8">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Unique Fragrances</span>
+                    </div>
+                    <div class="stat-item reveal">
+                        <span class="stat-number" data-count="64">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Districts Delivered</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GIFT SET -->
+        <section class="section section-dark">
+            <div class="container">
+                <div class="gift-showcase reveal">
+                    <div class="gift-image">
+                        <img src="assets/gift-box.jpeg" alt="RADWAAN Gift Set" loading="lazy">
+                    </div>
+                    <div class="gift-content">
+                        <span class="section-subtitle">The Perfect Gift</span>
+                        <h2 class="section-title-left">The Paradise Collection</h2>
+                        <div class="section-divider section-divider-left"></div>
+                        <p>Five exquisite fragrances — three heritage attars and two modern perfumes — presented in an emerald green gift box with champagne satin interior. Complete with a handwritten note card and gold ribbon.</p>
+                        <p>For Eid, weddings, anniversaries, or simply to say <em>"you deserve the finest."</em></p>
+                        <div class="gift-price">
+                            <span class="gift-price-label">Starting from</span>
+                            <span class="gift-price-amount">৳4,500</span>
+                        </div>
+                        <a href="shop.html?category=gift" class="btn btn-primary btn-shine">Shop Gift Sets</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HADITH -->
+        <section class="section-hadith">
+            <div class="container">
+                <div class="hadith-card reveal">
+                    <div class="hadith-ornament">✦</div>
+                    <p class="hadith-text">"Whoever is offered perfume should not refuse it, for it is light to carry and has a pleasant scent."</p>
+                    <cite class="hadith-source">— Sahih Muslim</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR STORY -->
+        <section class="section section-story">
+            <div class="story-bg" style="background-image:url('assets/heritage-craft.jpeg')"></div>
+            <div class="story-overlay"></div>
+            <div class="container">
+                <div class="story-content reveal">
+                    <span class="section-subtitle">Our Heritage</span>
+                    <h2 class="section-title">Crafted with Centuries of Wisdom</h2>
+                    <div class="section-divider"></div>
+                    <p>From the ancient oud forests to the rose valleys of Taif, every ingredient in a RADWAAN fragrance carries a story. We are dedicated to preserving the art of Eastern perfumery while mastering the innovations of the modern world. Each fragrance is a bridge between the past and the present — timeless, yet always relevant.</p>
+                    <a href="about.html" class="btn btn-primary btn-shine">Read Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="section section-dark">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">What People Say</span>
+                    <h2 class="section-title">Customer Experiences</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="testimonials-slider reveal" id="testimonialsSlider">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p class="testimonial-text">"The Oud Al Firdaus attar is absolutely incredible. One small application lasts the entire day and the compliments are nonstop. This is what real luxury fragrance should be."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">A</div>
+                                <div><strong>Ahmed R.</strong><span>Chattogram</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p class="testimonial-text">"I bought the Discovery Set as a gift for my husband's birthday. The packaging alone made him speechless. The fragrances inside? Each one is a masterpiece. RADWAAN has set a new standard."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">F</div>
+                                <div><strong>Fatima K.</strong><span>Dhaka</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p class="testimonial-text">"As someone who has tried dozens of imported attars, I can confidently say RADWAAN's quality matches or exceeds brands costing three times more. Proud to support a Bangladeshi brand this exceptional."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">H</div>
+                                <div><strong>Hassan M.</strong><span>Sylhet</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                            <p class="testimonial-text">"Sultan EDP is now my daily signature scent. The projection is unreal — people ask me what I'm wearing wherever I go. RADWAAN truly understands what a modern man wants in a fragrance."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">R</div>
+                                <div><strong>Rafiq S.</strong><span>Chattogram</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonials-controls">
+                        <button class="testimonial-btn" id="testimonialPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                        <div class="testimonial-dots" id="testimonialDots"></div>
+                        <button class="testimonial-btn" id="testimonialNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY RADWAAN -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-subtitle">The RADWAAN Difference</span>
+                    <h2 class="section-title">Why Choose Us</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="features-grid reveal">
+                    <div class="feature-card stagger">
+                        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                        <h4>Premium Ingredients</h4>
+                        <p>Sourced from the finest origins — oud, rose, musk, amber, saffron, and sandalwood.</p>
+                    </div>
+                    <div class="feature-card stagger">
+                        <div class="feature-icon"><i class="fas fa-hand-sparkles"></i></div>
+                        <h4>Artisan Crafted</h4>
+                        <p>Every fragrance is carefully blended and tested for perfection before bottling.</p>
+                    </div>
+                    <div class="feature-card stagger">
+                        <div class="feature-icon"><i class="fas fa-box-open"></i></div>
+                        <h4>Luxury Packaging</h4>
+                        <p>Emerald boxes, gold foil, satin interiors — the experience begins before the first spray.</p>
+                    </div>
+                    <div class="feature-card stagger">
+                        <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <h4>Nationwide Delivery</h4>
+                        <p>From Chattogram to every corner of Bangladesh, delivered to your doorstep with care.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA BANNER -->
+        <section class="section-cta-banner">
+            <div class="container">
+                <div class="cta-banner reveal">
+                    <h2>Ready to Discover Your Signature Scent?</h2>
+                    <p>Explore our collection of premium attars and perfumes crafted for those who appreciate the extraordinary.</p>
+                    <div class="cta-banner-btns">
+                        <a href="shop.html" class="btn btn-primary btn-lg btn-shine">Shop Now</a>
+                        <a href="https://wa.me/8801814112128" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Chat With Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/logo.png" alt="RADWAAN" class="footer-logo">
+                    <p class="footer-tagline">Ancient Essence, Modern Mastery</p>
+                    <p class="footer-desc">Bangladesh's premier luxury fragrance house. Crafting exceptional attars and perfumes from Chattogram to the world.</p>
+                </div>
+                <div class="footer-links"><h4>Explore</h4><a href="index.html">Home</a><a href="collections.html">Collections</a><a href="shop.html">Shop</a><a href="about.html">Our Story</a></div>
+                <div class="footer-links"><h4>Help</h4><a href="shipping.html">Shipping & Delivery</a><a href="contact.html">Contact Us</a></div>
+                <div class="footer-contact"><h4>Get in Touch</h4><a href="mailto:contact.radwaan@gmail.com"><i class="fas fa-envelope"></i> contact.radwaan@gmail.com</a><a href="https://wa.me/8801814112128"><i class="fab fa-whatsapp"></i> +880 1814-112128</a><p><i class="fas fa-map-marker-alt"></i> Chattogram, Bangladesh</p></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025–2026 RADWAAN (رضوان). All Rights Reserved.</p></div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/8801814112128" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
